@@ -1,0 +1,9 @@
+/.idea/
+/.vscode/
+/vendor/
+/node_modules/
+/.phpunit.result.cache
+/phpunit.xml
+/behat.yml
+*.log
+*.zip
